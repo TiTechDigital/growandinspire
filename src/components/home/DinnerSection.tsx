@@ -64,7 +64,6 @@ const CONTENT: Record<Lang, {
       'Every detail is designed to create an environment where conversations unfold naturally, perspectives expand and relationships are built on trust.',
     ],
     highlights: [
-      'Food and drinks are covered by Alketa.',
       'A gathering in Berlin — a refined culinary experience.',
       'Networking.',
       'The presentation of a new, innovative platform.',
@@ -160,7 +159,6 @@ const CONTENT: Record<Lang, {
       'Çdo detaj është menduar për të krijuar një ambient ku bisedat zhvillohen natyrshëm, perspektivat zgjerohen dhe marrëdhëniet ndërtohen mbi besim.',
     ],
     highlights: [
-      'Pijet dhe ushqimi janë të mbuluara nga Alketa.',
       'Takimi në Berlin — një përvojë e rafinuar kulinare.',
       'Networking.',
       'Prezantimi i një platforme të re inovative.',

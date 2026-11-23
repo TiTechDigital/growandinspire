@@ -5,7 +5,7 @@ import { X } from 'lucide-react'
 import { useI18n } from '@/components/i18n/I18nProvider'
 import type { Lang } from '@/lib/i18n'
 
-const CONTENT: Record<Lang, { badge: string; title: string; desc: string[]; foodNote: string; apply: string; dismiss: string }> = {
+const CONTENT: Record<Lang, { badge: string; title: string; desc: string[]; apply: string; dismiss: string }> = {
   en: {
     badge: 'Exclusive Experience',
     title: 'Dinner with Alketa',
@@ -13,7 +13,7 @@ const CONTENT: Record<Lang, { badge: string; title: string; desc: string[]; food
       'Around the right table, ideas turn into partnerships.',
       'Dinner with Alketa is an exclusive experience for entrepreneurs, leaders and professionals who value authentic conversations, the exchange of experience and connections that last. This event is built for a limited group of participants with a business profile, experience, influence or the potential to contribute to a meaningful conversation on motivation, business growth, decision-making, market challenges and opportunities for collaboration. Its value lies in access to a curated circle of people, the quality of the exchange, and the chance to build deeper professional relationships in an exclusive setting.',
     ],
-    foodNote: 'Food and drinks are personally curated by Alketa.',
+
     apply: 'Apply now',
     dismiss: 'Maybe later',
   },
@@ -24,7 +24,7 @@ const CONTENT: Record<Lang, { badge: string; title: string; desc: string[]; food
       'Rreth tavolinës së duhur, idetë kthehen në bashkëpunime.',
       'Dinner with Alketa është një eksperiencë ekskluzive për sipërmarrës, drejtues dhe profesionistë që vlerësojnë bisedat autentike, shkëmbimin e përvojës dhe lidhjet që zgjasin. Ky event është ndërtuar për një grup të kufizuar pjesëmarrësish që kanë profil biznesi, eksperiencë, ndikim ose potencial për të kontribuar në një bisedë cilësore mbi motivimin, rritjen e biznesit, vendimmarrjen, sfidat e tregut dhe mundësitë e bashkëpunimit. Vlera e aktivitetit qëndron te aksesi në një rreth të kuruar njerëzish, te cilësia e shkëmbimit dhe te mundësia për të ndërtuar marrëdhënie më të thella profesionale në një ambient ekskluziv.',
     ],
-    foodNote: 'Ushqimi dhe pijet kurohen personalisht nga Alketa.',
+
     apply: 'Apliko tani',
     dismiss: 'Ndoshta më vonë',
   },
