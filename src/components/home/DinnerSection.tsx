@@ -333,7 +333,7 @@ export function DinnerSection() {
   return (
     <section id="dinner" className="bg-brand-cream pt-28 lg:pt-40 pb-20 lg:pb-28 scroll-mt-20">
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Banner album (auto-rotating) */}
+        {/* Event poster */}
         <DinnerAlbum />
 
         {/* Intro */}
