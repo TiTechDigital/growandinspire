@@ -1,7 +1,7 @@
 'use client'
 
 import { useState, useEffect } from 'react'
-import { UtensilsCrossed, Calendar, Clock, MessageCircle, Users, Link2, Sparkles, Check } from 'lucide-react'
+import { UtensilsCrossed, Calendar, Clock, Euro, MessageCircle, Users, Link2, Sparkles, Check } from 'lucide-react'
 import { Input, Textarea } from '@/components/ui/FormField'
 import { DinnerAlbum } from '@/components/home/DinnerAlbum'
 import { submitDinnerApplication } from '@/lib/actions/forms'
@@ -10,6 +10,9 @@ import { isValidEmail, isValidPhone, isValidProfile } from '@/lib/validation'
 import type { Lang } from '@/lib/i18n'
 
 const AWAITS_ICONS = [MessageCircle, Users, Link2, UtensilsCrossed, Sparkles]
+// Set to true to show the price on the page
+const SHOW_PRICE = false
+
 
 const CONTENT: Record<Lang, {
   badge: string
@@ -21,7 +24,8 @@ const CONTENT: Record<Lang, {
   date: string
   timeLabel: string
   time: string
-  priceText: string
+  priceLabel: string
+  price: string
   applyNow: string
   communityTitle: string
   community: string[]
@@ -63,7 +67,6 @@ const CONTENT: Record<Lang, {
       'Every detail is designed to create an environment where conversations unfold naturally, perspectives expand and relationships are built on trust.',
     ],
     highlights: [
-      'Food and drinks are covered by Alketa.',
       'A gathering in Berlin — a refined culinary experience.',
       'Networking.',
       'The presentation of a new, innovative platform.',
@@ -72,7 +75,8 @@ const CONTENT: Record<Lang, {
     date: '15 December 2026',
     timeLabel: 'Time',
     time: '20:00',
-    priceText: 'The participation fee is 199€.',
+    priceLabel: 'Price',
+    price: '125€',
     applyNow: 'Apply now',
     communityTitle: 'A CAREFULLY CREATED COMMUNITY',
     community: [
@@ -158,7 +162,6 @@ const CONTENT: Record<Lang, {
       'Çdo detaj është menduar për të krijuar një ambient ku bisedat zhvillohen natyrshëm, perspektivat zgjerohen dhe marrëdhëniet ndërtohen mbi besim.',
     ],
     highlights: [
-      'Pijet dhe ushqimi janë të mbuluara nga Alketa.',
       'Takimi në Berlin — një përvojë e rafinuar kulinare.',
       'Networking.',
       'Prezantimi i një platforme të re inovative.',
@@ -167,7 +170,8 @@ const CONTENT: Record<Lang, {
     date: '15 Dhjetor 2026',
     timeLabel: 'Ora',
     time: '20:00',
-    priceText: 'Tarifa e pjesëmarrjes është 199€.',
+    priceLabel: 'Çmimi',
+    price: '125€',
     applyNow: 'Apliko tani',
     communityTitle: 'NJË KOMUNITET I KRIJUAR ME KUJDES',
     community: [
@@ -327,7 +331,7 @@ export function DinnerSection() {
   return (
     <section id="dinner" className="bg-brand-cream pt-28 lg:pt-40 pb-20 lg:pb-28 scroll-mt-20">
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Banner album (auto-rotating) */}
+        {/* Event poster */}
         <DinnerAlbum />
 
         {/* Intro */}
@@ -368,6 +372,15 @@ export function DinnerSection() {
                 <p className="font-semibold text-brand-black">{c.time}</p>
               </div>
             </div>
+            {SHOW_PRICE && (
+            <div className="flex items-center gap-3 bg-brand-white border border-black/8 rounded-2xl px-5 py-4">
+              <Euro size={22} className="text-brand-gold" strokeWidth={1.5} />
+              <div>
+                <p className="text-black/40 text-xs uppercase tracking-wider">{c.priceLabel}</p>
+                <p className="font-semibold text-brand-black">{c.price}</p>
+              </div>
+            </div>
+            )}
           </div>
           <button
             type="button"
