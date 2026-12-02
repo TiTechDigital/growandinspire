@@ -11,7 +11,7 @@ import type { Lang } from '@/lib/i18n'
 
 const AWAITS_ICONS = [MessageCircle, Users, Link2, UtensilsCrossed, Sparkles]
 // Set to true to show the price on the page
-const SHOW_PRICE = false
+const SHOW_PRICE = true
 
 
 const CONTENT: Record<Lang, {
