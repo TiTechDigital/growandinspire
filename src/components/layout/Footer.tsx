@@ -91,7 +91,7 @@ export function Footer() {
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
                     placeholder={t('footer.emailPlaceholder')}
-                    className="flex-1 bg-white/8 border border-white/15 rounded-full px-5 py-3 text-sm text-brand-white placeholder:text-white/30 focus:outline-none focus:border-brand-gold transition-colors"
+                    className="flex-1 min-w-0 bg-white/8 border border-white/15 rounded-full px-5 py-3 text-sm text-brand-white placeholder:text-white/30 focus:outline-none focus:border-brand-gold transition-colors"
                   />
                   <button
                     type="submit"
