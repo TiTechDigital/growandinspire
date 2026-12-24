@@ -166,7 +166,8 @@ export function Footer() {
 
         {/* Bottom bar */}
         <div className="pt-8 border-t border-white/10 flex flex-col sm:flex-row justify-between items-center gap-4">
-          <p className="text-xs">
+          {/* Text is ~35.8em wide: size it from the space inside the px-4 padding so it stays on one line on phones */}
+          <p className="whitespace-nowrap text-[clamp(8px,calc((100vw-2rem)/36.4),12px)] leading-4">
             © {new Date().getFullYear()} Grow and Inspire. All rights reserved. Designed by{' '}
             <a href="https://netech-360.com" target="_blank" rel="noopener noreferrer" className="hover:text-brand-white transition-colors">
               netech-360.com
